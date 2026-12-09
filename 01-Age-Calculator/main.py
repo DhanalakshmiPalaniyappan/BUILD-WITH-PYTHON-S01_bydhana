@@ -1,4 +1,4 @@
-print("\t\t\tAGE CALCUALTOR")
+print("\t\t\tAGE CALCULATOR")
 birth=int(input("Enter your Birth year:\n"))
 current=2026
 age= current - birth
