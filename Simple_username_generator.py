@@ -1,0 +1,5 @@
+print("\t\t\tWelcome to the Username Generator!\n\nType your name below to craft your custom handle.")
+name= input("Enter your first name:\n")
+year=input("Enter your birth year:\n")
+favno=input("Enter your favourite number:\n")
+print("Your Unique username is ",(name)+(year)+(favno))
