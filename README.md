@@ -1,4 +1,4 @@
-# BUILD-WITH-PYTHON-S01
+
 # 🐍 BUILD WITH PYTHON | SEASON 01
 
 ### From Basics to Projects 🚀
