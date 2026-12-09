@@ -1,3 +1,8 @@
+print('''
+========================================
+     🎂 WELCOME TO AGE CALCULATOR 🎂
+========================================
+       Let's find out your age!
 ''')
 name = input("Hello! What's your name? ")
 birth_year = int(input("Enter your birth year: "))
