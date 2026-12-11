@@ -3,6 +3,7 @@ name=str(input("Dear user enter your name :\n"))
 age=int(input("Enter your age :\n"))
 if age < 0:
     print("Invalid age! Please enter a positive age.")
+else:
 months = age * 12
 days = age * 365.35
 
